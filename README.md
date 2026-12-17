@@ -1,6 +1,4 @@
-# library_admin_system-Java_demo-
-
-# Library Admin System
+# Library Admin System in java
 
 A lightweight desktop library management demo built with **Java** and **JavaFX**. It supports adding, editing, deleting, searching, sorting, borrowing, and returning books, with automatic persistence to a local plain-text file (`books.txt`).
 
